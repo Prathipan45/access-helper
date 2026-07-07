@@ -44,13 +44,6 @@ mcp_toolset = McpToolset(
     )
 )
 
-# Pydantic schemas for structured output
-class OrchestratorOutput(BaseModel):
-    decision: str = "none"
-    simplified_text: str = ""
-    formatted_text: str = ""
-    status_message: str = ""
-
 # 2. Specialized Sub-Agents with MCP tools wired in
 simplifier_agent = Agent(
     name="simplifier_agent",
@@ -89,9 +82,7 @@ orchestrator_agent = Agent(
                 "- For jargon lookup or text simplification, call the `simplifier_agent` tool. "
                 "Determine what the user wants to do and immediately call the appropriate tool. "
                 "You are forbidden from trying to handle accessibility checks, alt text, jargon, or simplification directly. "
-                "You must gather the results from your tool calls and return them as a valid OrchestratorOutput JSON. "
-                "If a task cannot be done, set `decision` to 'none' and describe the reason in `status_message`.",
-    output_schema=OrchestratorOutput,
+                "Once you receive the response from the sub-agent tool, write down the final result clearly in natural language as your response.",
     tools=[AgentTool(simplifier_agent), AgentTool(formatter_agent)],
     description="Orchestrator that handles accessibility requests by delegating to simplifier and formatter agents."
 )
@@ -164,9 +155,12 @@ def security_checkpoint(ctx: Context, node_input: types.Content) -> Event:
 def security_error(node_input: str) -> str:
     return f"Execution blocked: {node_input}"
 
-async def human_review(ctx: Context, node_input: OrchestratorOutput) -> AsyncGenerator[Event, None]:
-    # Check if we have a simplified text to review
-    if not node_input.simplified_text or node_input.simplified_text == "Rejected by human review.":
+async def human_review(ctx: Context, node_input: str) -> AsyncGenerator[Event, None]:
+    # Check if this is a simplification/jargon request
+    user_input = ctx.state.get("user_input", "").lower()
+    is_simplification = any(w in user_input for w in ["simplify", "jargon", "explain"])
+    
+    if not is_simplification:
         yield Event(output=node_input, route="auto_pass")
         return
         
@@ -174,26 +168,21 @@ async def human_review(ctx: Context, node_input: OrchestratorOutput) -> AsyncGen
     if not ctx.resume_inputs:
         yield RequestInput(
             interrupt_id="approval_status",
-            message=f"Please review the simplified text:\n\n{node_input.simplified_text}\n\nDo you approve? (yes/no)"
+            message=f"Please review the simplified text:\n\n{node_input}\n\nDo you approve? (yes/no)"
         )
         return
         
     # Retrieve response
     response = ctx.resume_inputs.get("approval_status", "").strip().lower()
     if response in ["yes", "y"]:
-        node_input.status_message += " (Human Approved)"
-        yield Event(output=node_input, route="approved")
+        yield Event(output=f"{node_input}\n\n*(Human Approved)*", route="approved")
     else:
-        node_input.status_message += " (Human Rejected)"
-        node_input.simplified_text = "Rejected by human review."
-        yield Event(output=node_input, route="rejected")
+        yield Event(output="Rejected by human review.", route="rejected")
 
-def final_output_node(ctx: Context, node_input: OrchestratorOutput) -> str:
+def final_output_node(ctx: Context, node_input: str) -> str:
     return (
         f"### Access-Helper Results\n\n"
-        f"**Status**: {node_input.status_message}\n\n"
-        f"**Simplified Text**:\n{node_input.simplified_text}\n\n"
-        f"**Formatted Text**:\n{node_input.formatted_text}"
+        f"{node_input}"
     )
 
 # 5. Workflow definition
