@@ -1,0 +1,29 @@
+[0:00 - HOOK]
+Hello everyone. Imagine trying to read an important document, but the language is so bogged down in heavy technical jargon that it is incomprehensible, or your screen-reader cannot navigate it because of poor formatting. That is the barrier that millions of individuals with visual or cognitive impairments face every single day.
+
+[0:20 - WHAT IT IS]
+To solve this, I built Access-Helper. It is an intelligent, multi-agent assistant developed under the Agents for Good track that automatically simplifies complex texts, checks for legibility compliance, and formats documents to be completely screen-reader friendly.
+
+[0:40 - SHOW THE BANNER]
+(show assets/cover_page_banner.png)
+As you can see on the cover banner, Access-Helper is designed around three main pillars: automated accessibility audits, multi-agent collaboration, and robust security gates.
+
+[1:00 - ARCHITECTURE]
+(show assets/architecture_diagram.png)
+Let's look at the workflow architecture. The flow starts when a user uploads content, which goes directly to our Security Checkpoint node to scrub PII and check for prompt injections. Once cleared, it moves to the orchestrator_agent node. The orchestrator determines the user's needs and uses AgentTools to delegate tasks to two specialists: the simplifier_agent, which decodes complex technical jargon, and the formatter_agent, which restructures the layout. Both agents leverage tools on our dedicated stdio MCP Server to run contrast checks, lookup jargon terms, reformat headings, and draft alt-text descriptions. Finally, if text is simplified, the workflow routes to a human_review node for a human-in-the-loop approval step before emitting the final markdown output.
+
+[2:00 - LIVE DEMO]
+(switch to playground at localhost:18081)
+Let's run a live demo using three distinct test cases.
+(pause)
+First, let's test a simple layout audit. I will input: "Please check the accessibility of a webpage with background color #FFFFFF and text color #333333. Let me know if it's compliant." As we submit, the orchestrator_agent routes this directly to the formatter_agent. The formatter uses the check_contrast tool and returns the exact ratio, confirming it passes WCAG AAA compliance.
+(pause)
+Second, let's run a jargon simplification request with human review: "Explain this technical requirement: 'We need to mitigate data exposure by using heuristic rate limiting on API endpoints.'" The orchestrator delegates this to the simplifier_agent, which calls the explain_jargon MCP tool. Notice how the playground pauses and shows a prompt asking: "Please review the simplified text: ... Do you approve? (yes/no)". I will type "yes" and hit submit. The flow completes and outputs the beautifully formatted plain language.
+(pause)
+Third, let's see how our security gate behaves when sensitive data is present. I will send: "Simplify this for our customer: 'The PCI-DSS guidelines require scrubbing. My card number is 4111-1111-1111-1111.'" Immediately at the start of the workflow, the Security Checkpoint regex identifies the credit card sequence and redacts it. The final output is completed, but the sensitive number is replaced with "[REDACTED_CC]".
+
+[3:00 - SECURITY & MCP]
+This project is secure by design. The Security Checkpoint scrubs PII and checks for prompt injections, creating a structured JSON audit log in our backend. At the same time, our custom stdio MCP Server exposes powerful utility tools that enable the sub-agents to act with precision.
+
+[3:30 - IMPACT / CLOSE]
+By combining multi-agent delegation, human-in-the-loop guardrails, and secure data sanitization, Access-Helper makes the web a more inclusive place for everyone. Thank you.

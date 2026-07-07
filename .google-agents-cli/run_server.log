@@ -1,0 +1,202 @@
+WARNING: The --reload flag is not supported on Windows because it forces Uvicorn to use SelectorEventLoop, which does not support subprocesses (needed for executing tools). Forcing --no-reload.
+2026-07-07 09:18:36,650 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-07-07 09:18:36,650 - INFO - local_storage.py:88 - Using per-agent session storage rooted at C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper
+2026-07-07 09:18:36,651 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper
+C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\cli\fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\auth\credential_service\in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [31988]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49689 - "GET / HTTP/1.1" 404 Not Found
+2026-07-07 09:18:37,163 - INFO - local_storage.py:64 - Creating local session service at C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\app\.adk\session.db
+2026-07-07 09:18:37,184 - INFO - api_server.py:860 - New session created: ca0d0d9e-bd9d-4d1e-8afb-8d96ebbbb753
+INFO:     127.0.0.1:49690 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-07-07 09:18:37,194 - INFO - envs.py:83 - Loaded .env file for app at C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.env
+2026-07-07 09:18:37,196 - INFO - envs.py:83 - Loaded .env file for app at C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.env
+C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\features\_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.PLUGGABLE_AUTH is enabled.
+  check_feature_enabled()
+2026-07-07 09:18:37,339 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\utils\_telemetry_context.py
+INFO:     127.0.0.1:49691 - "POST /run_sse HTTP/1.1" 200 OK
+2026-07-07 09:18:37,379 - INFO - agent.py:161 - Security Log: {"timestamp": "2026-07-07T03:48:37.379790", "session_id": "ca0d0d9e-bd9d-4d1e-8afb-8d96ebbbb753", "pii_found": false, "injection_detected": false, "length_violated": false, "length": 71, "severity": "INFO"}
+2026-07-07 09:18:37,415 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py
+2026-07-07 09:18:37,435 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\flows\llm_flows\compaction.py
+2026-07-07 09:18:37,458 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\apps\compaction.py
+2026-07-07 09:18:37,481 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\apps\llm_event_summarizer.py
+2026-07-07 09:18:37,504 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\auth\auth_preprocessor.py
+2026-07-07 09:18:37,542 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\models\lite_llm.py
+2026-07-07 09:18:37,571 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\models\anthropic_llm.py
+C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\tools\set_model_response_tool.py:116: UserWarning: [EXPERIMENTAL] feature FeatureName.JSON_SCHEMA_FOR_FUNC_DECL is enabled.
+  build_function_declaration(
+2026-07-07 09:18:37,591 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\tools\set_model_response_tool.py
+2026-07-07 09:18:37,604 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\tools\google_search_tool.py
+2026-07-07 09:18:37,624 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\tools\vertex_ai_search_tool.py
+2026-07-07 09:18:38,192 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\__init__.py
+2026-07-07 09:18:38,213 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_api.py
+2026-07-07 09:18:38,241 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_models.py
+2026-07-07 09:18:38,261 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\__init__.py
+2026-07-07 09:18:38,285 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\connection.py
+2026-07-07 09:18:38,313 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_backends\sync.py
+2026-07-07 09:18:38,328 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_exceptions.py
+2026-07-07 09:18:38,346 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_utils.py
+2026-07-07 09:18:38,362 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_backends\base.py
+2026-07-07 09:18:38,375 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_ssl.py
+2026-07-07 09:18:38,396 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_synchronization.py
+2026-07-07 09:18:38,415 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_trace.py
+2026-07-07 09:18:38,438 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\http11.py
+2026-07-07 09:18:38,456 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\interfaces.py
+2026-07-07 09:18:38,477 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py
+2026-07-07 09:18:38,506 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\http_proxy.py
+2026-07-07 09:18:38,529 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\http2.py
+2026-07-07 09:18:38,553 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_sync\socks_proxy.py
+2026-07-07 09:18:38,571 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\__init__.py
+2026-07-07 09:18:38,597 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\connection.py
+2026-07-07 09:18:38,614 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_backends\auto.py
+2026-07-07 09:18:38,641 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\http11.py
+2026-07-07 09:18:38,658 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\interfaces.py
+2026-07-07 09:18:38,680 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\connection_pool.py
+2026-07-07 09:18:38,702 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\http_proxy.py
+2026-07-07 09:18:38,729 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\http2.py
+2026-07-07 09:18:38,756 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_async\socks_proxy.py
+2026-07-07 09:18:38,784 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_backends\mock.py
+2026-07-07 09:18:38,802 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_backends\anyio.py
+2026-07-07 09:18:38,823 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\httpcore\_backends\trio.py
+2026-07-07 09:18:39,909 - INFO - google_llm.py:210 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-07-07 09:18:41,917 - INFO - google_llm.py:279 - Response received from the model.
+2026-07-07 09:18:41,919 - ERROR - _node_runner.py:153 - Node execution failed with exception
+Traceback (most recent call last):
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 135, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 255, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 269, in _run_node_loop
+    async for event in agen:
+      self._track_event_in_context(event, ctx)
+      await self._enqueue_event(event, ctx)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 217, in run
+    async for item in agen:
+    ...<12 lines>...
+        yield Event(output=validated)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 559, in _run_impl
+    async for event in agen:
+    ...<4 lines>...
+      yield event
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py", line 340, in run_llm_agent_as_node
+    process_llm_agent_output(agent, ctx, event)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py", line 271, in process_llm_agent_output
+    output = validate_schema(agent.output_schema, text)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\utils\_schema_utils.py", line 124, in validate_schema
+    return schema.model_validate_json(json_text).model_dump(exclude_none=True)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\pydantic\main.py", line 782, in model_validate_json
+    return cls.__pydantic_validator__.validate_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        json_data, strict=strict, extra=extra, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for OrchestratorOutput
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='I am sorry, but I cannot... of color combinations.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
+2026-07-07 09:18:41,937 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py
+2026-07-07 09:18:41,990 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_base_node.py
+2026-07-07 09:18:41,991 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\agents\llm_agent.py
+2026-07-07 09:18:41,991 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\utils\_schema_utils.py
+2026-07-07 09:18:42,020 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\utils\_retry_utils.py
+2026-07-07 09:18:42,024 - ERROR - runners.py:819 - Root node access_helper_workflow failed.
+Traceback (most recent call last):
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py", line 815, in _cleanup_root_task
+    await task
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py", line 560, in _drive_root_node
+    raise ctx.error
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 135, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 255, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 269, in _run_node_loop
+    async for event in agen:
+      self._track_event_in_context(event, ctx)
+      await self._enqueue_event(event, ctx)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 217, in run
+    async for item in agen:
+    ...<12 lines>...
+        yield Event(output=validated)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 559, in _run_impl
+    async for event in agen:
+    ...<4 lines>...
+      yield event
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py", line 340, in run_llm_agent_as_node
+    process_llm_agent_output(agent, ctx, event)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py", line 271, in process_llm_agent_output
+    output = validate_schema(agent.output_schema, text)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\utils\_schema_utils.py", line 124, in validate_schema
+    return schema.model_validate_json(json_text).model_dump(exclude_none=True)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\pydantic\main.py", line 782, in model_validate_json
+    return cls.__pydantic_validator__.validate_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        json_data, strict=strict, extra=extra, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for OrchestratorOutput
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='I am sorry, but I cannot... of color combinations.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
+2026-07-07 09:18:42,042 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py
+2026-07-07 09:18:42,060 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\opentelemetry\trace\__init__.py
+2026-07-07 09:18:42,074 - INFO - agent_change_handler.py:43 - Change detected in agents directory: C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\opentelemetry\sdk\trace\__init__.py
+2026-07-07 09:18:42,076 - ERROR - api_server.py:1601 - Error in event_generator: 1 validation error for OrchestratorOutput
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='I am sorry, but I cannot... of color combinations.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
+Traceback (most recent call last):
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\cli\api_server.py", line 1573, in event_generator
+    async for event in agen:
+    ...<25 lines>...
+        yield f"data: {sse_event}\n\n"
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py", line 1037, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py", line 574, in _run_node_async
+    await self._cleanup_root_task(task, self.agent.name)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py", line 815, in _cleanup_root_task
+    await task
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\runners.py", line 560, in _drive_root_node
+    raise ctx.error
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 135, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 255, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 269, in _run_node_loop
+    async for event in agen:
+      self._track_event_in_context(event, ctx)
+      await self._enqueue_event(event, ctx)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 217, in run
+    async for item in agen:
+    ...<12 lines>...
+        yield Event(output=validated)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 559, in _run_impl
+    async for event in agen:
+    ...<4 lines>...
+      yield event
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py", line 340, in run_llm_agent_as_node
+    process_llm_agent_output(agent, ctx, event)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\workflow\_llm_agent_wrapper.py", line 271, in process_llm_agent_output
+    output = validate_schema(agent.output_schema, text)
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\google\adk\utils\_schema_utils.py", line 124, in validate_schema
+    return schema.model_validate_json(json_text).model_dump(exclude_none=True)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\prath\OneDrive\Documents\adk_workspace\access-helper\.venv\Lib\site-packages\pydantic\main.py", line 782, in model_validate_json
+    return cls.__pydantic_validator__.validate_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        json_data, strict=strict, extra=extra, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for OrchestratorOutput
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='I am sorry, but I cannot... of color combinations.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
